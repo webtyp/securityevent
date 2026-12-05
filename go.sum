@@ -12,5 +12,5 @@ webtyp.com/model v0.2.25 h1:7Vk6+jAg+Ajn36eIHBv5MbMz5t8xg+P8vbe8TFF6Kos=
 webtyp.com/model v0.2.25/go.mod h1:UQYKPyr+VmirnvSoWNmFgUDAijSlT2x3Ynn/QpUbkoU=
 webtyp.com/msgtype v0.1.2 h1:t11g5G58SUYjNrt/N+MFfigAtA3SfWWxOyg88YQ97Fw=
 webtyp.com/msgtype v0.1.2/go.mod h1:koFtAEf9xTbZChhfeegJLWntKVa/ndm2RCu1fUhT/54=
-webtyp.com/time v0.6.7 h1:W+V51EaIi1+/wBRYYAwXaMw3CROE7mTg7bAm/UpMRgI=
-webtyp.com/time v0.6.7/go.mod h1:x5ac3DVAdZiNQVP4KYhS+vBSQUejGkDOYJfy4zqSaRQ=
+webtyp.com/time v0.6.8 h1:WEFpKYfg4+HvjcWsx/BIk7rYoTDuMeZtKoKXLz2M8iA=
+webtyp.com/time v0.6.8/go.mod h1:x5ac3DVAdZiNQVP4KYhS+vBSQUejGkDOYJfy4zqSaRQ=
