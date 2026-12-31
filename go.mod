@@ -8,7 +8,7 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.3.0
 	webtyp.com/msgtype v0.1.2
-	webtyp.com/time v0.7.1
+	webtyp.com/time v0.7.2
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/lang v0.1.30 // indirect
+	webtyp.com/lang v0.1.31 // indirect
 )
